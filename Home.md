@@ -1,6 +1,6 @@
 # About KerbalHealth
 
-**KerbalHealth is a mod for Kerbal Space Program that gives an ability (and responsibility) to manage kerbals' health.**
+**KerbalHealth is a mod for Kerbal Space Program that gives you an ability (and responsibility) to manage kerbals' health.**
 
 Every kerbal has Health Points (HP), which is an abstraction for his/her physical and mental condition, stamina, and workability. The maximum number of HP is determined by the kerbal's level. If HP falls to 0, the kerbal dies! If HP falls to 20% of the maximum, he/she is considered exhausted and cannot operate (technically, becomes a Tourist).
 
