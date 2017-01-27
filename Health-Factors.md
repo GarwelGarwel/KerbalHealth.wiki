@@ -7,6 +7,7 @@ Health factors is what changes a kerbal's health. They can be of two types: ordi
 * Overpopulation (scaled in proportion to crew/capacity ratio): -7 HP/day for a full vessel
 * Loneliness (only 1 kerbal on the vessel, badass kerbals immune): -1 HP/day
 * KSC (kerbal is recuperating in KSC, i.e. available): +5 HP/day
+* Assigned (kerbal is on a mission): 0 by default
 
 ## Health Multipliers
 
