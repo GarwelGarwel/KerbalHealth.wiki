@@ -17,6 +17,7 @@ The module has these fields. All are optional:
 ## Example
 
 This is the default configuration for the Cupola part:
+
 	@PART[cupola]
 	{
 		MODULE
