@@ -1,5 +1,3 @@
-# Health Factors
-
 Health factors is what changes a kerbal's health. They can be of two types: ordinary and marginal.
 
 ## Ordinary Health Factors
