@@ -4,7 +4,7 @@ The module has these fields. All are optional:
 * `alwaysActive`: If true, the module cannot be turned off, even if it runs out of Electric Charge. It is recommended that you only enable this if the module doesn't use any EC. Default is false.
 * `isActive`: Is the module enabled from the start? Default is true.
 * `partCrewOnly`: If true, this part affects only crew inside it. Otherwise, the entire vessel will be affected. Default is false.
-* `multiplyFactor`: Effect of which factor this module changes. Allowed values: Assigned, Overpopulation, Loneliness, Microgravity, KSC, All. Default is "All".
+* `multiplyFactor`: Effect of which factor this module changes. Allowed values: Assigned, Overpopulation, Loneliness, Microgravity, Connected, EVA, Home, KSC, All ([[see here for details of the factors|Health-Factors]]). Default is "All".
 * `multiplier`: How the factor's effect is changed. For instance, `multiplier = 0.75` means that this factor is reduced by one quarter. In Editor, it will be displayed as "-25%". Default is 1, i.e. no multiplier.
 * `crewCap`: How many kerbals this multiplier affects before its effect start diminishing. The more extra crew you have, the less effective the multiplier will be, the more of these you need to have on the ship. If no crew cap specified, the effect will not diminish.
 * `hpChangePerDay`: Flat HP change per day for affected crew members. `hpChangePerDay = 1` means that every affected crew member will gain 1 additional Health Point per day while this module is active.
@@ -27,7 +27,6 @@ This is the default configuration for the Cupola part:
 		MODULE
 		{
 			name = ModuleKerbalHealth
-			partCrewOnly = true
 			ecConsumptionPerKerbal = 1
 			multiplyFactor = Overpopulation
 			multiplier = 0.5
