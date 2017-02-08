@@ -1,4 +1,4 @@
-##Features as of 0.4.4 (beta)
+##Features as of 0.4.5
 
 * Every kerbal, including Tourists, has Health Points (HP).
 * Maximum HP increase with kerbals' level. A 5-level kerbal is 50% "healthier" than a newbie.
