@@ -15,9 +15,9 @@ Health factors is what changes a kerbal's health. They can be of two types: ordi
 
 Certain parts can reduce or increase the effect of a health factor allowing for much longer and healthier flights, in exchange for a good amount of EC. A part can give this bonus to a limited number of kerbals. If it affects more than its crew cap, its effect is diminished.
 
-## Marginal Health Factors
+## Marginal Health Bonuses
 
-The Cupola provides "marginal health change" bonuses. If a kerbal receives, say, a 3% marginal health change bonus, he/she will recover 3% of their lacking health (i.e. of the difference between their current HP and the maximum HP) every day. This change works in parallel with the normal health factors above.
+The Cupola provides a "marginal health change" bonus. If a kerbal receives, say, a 3% marginal health change bonus, he/she will recover 3% of their lacking health (i.e. of the difference between their current HP and the maximum HP) every day. This change works in parallel with the normal health factors above.
 
 _Example: A 5-star kerbal (maximum HP = 150) currently has 50 Health Points and is in a vessel that gives him a 5% marginal change bonus. The vessel is full and he has a crewmate. It means that he recovers (150 - 50) x 5% = 5 HP per day and loses (1 + 7 - 1) = 5 HP per day. It means that the marginal change balances out the "normal" change and his health will stay around 50 HP (33%) until the situation changes._
 
