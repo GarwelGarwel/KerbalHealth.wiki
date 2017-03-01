@@ -3,7 +3,7 @@ Health factors is what changes a kerbal's health. They can be of two types: ordi
 ## Ordinary Health Factors
 
 * Assigned (kerbal is on a mission): -0.5 HP/day
-* Overpopulation (scaled in proportion to crew/capacity ratio): -6 HP/day for a full vessel
+* Crowded (scaled in proportion to crew/capacity ratio): -6 HP/day for a full vessel
 * Loneliness (only 1 kerbal on the vessel, badass kerbals immune): -1 HP/day
 * Microgravity (orbital/suborbital flight or under 0.1 g conditions, e.g. Minmus): -0.5 HP/day
 * EVA: -50 HP/day (don't abandon your kerbals outside for long!)
@@ -25,8 +25,8 @@ As you see, this mechanics may allow some kerbals to stay relatively healthy for
 
 ## Parts with Health Effects
 
-* Hitchhiker: -50% to Overpopulation for up to 4 kerbals, 1 EC/kerbal
-* Mk1 Crew Cabin: -50% to Overpopulation for up to 2 kerbals, 1 EC/kerbal
-* Mk2 Crew Cabin: -50% to Overpopulation for up to 4 kerbals, 1 EC/kerbal
-* Mk3 Passenger Module: -50% to Overpopulation for up to 16 kerbals, 0.75 EC/kerbal
-* PPD-12 Cupola Module: +1% marginal change, -50% to Overpopulation for 1 kerbal, 4 EC total
+* Hitchhiker: -50% to Crowded for up to 4 kerbals, 1 EC/sec per kerbal
+* Mk1 Crew Cabin: -50% to Crowded for up to 2 kerbals, 1 EC/sec per kerbal
+* Mk2 Crew Cabin: -50% to Crowded for up to 4 kerbals, 1 EC/sec per kerbal
+* Mk3 Passenger Module: -50% to Crowded for up to 16 kerbals, 0.75 EC/kerbal
+* PPD-12 Cupola Module: +1% marginal change, -50% to Crowded for 1 kerbal, up to 5 EC/sec total
