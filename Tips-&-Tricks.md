@@ -2,7 +2,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 **1. Consider mission duration**
 
-    If your mission is short, i.e. less than about 7 days, you don't really need to worry about health, because your kerbals can make it. It is more than enough to visit Mun. In other cases you may need to add some extra delta V to reach your destination and return in time.
+If your mission is short, i.e. less than about 7 days, you don't really need to worry about health, because your kerbals can make it. It is more than enough to visit Mun. In other cases you may need to add some extra delta V to reach your destination and return in time.
 
 **1. Use high-level kerbals
 
