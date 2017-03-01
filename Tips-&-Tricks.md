@@ -6,7 +6,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Use high-level kerbals**
 
-    Kerbals' maximum health increases with level: new recruits have 100 HP while five-star veterans have 150. It makes sense to take kerbals with more Health Points (HP) for longer missions. Remember that tourists are always level 0!
+    Kerbals' maximum health increases with level: new recruits have 100 Health Points (HP) while five-star veterans have 150. It makes sense to take kerbals with more HP for longer missions. Remember that tourists are always level 0!
 
 1. **Let your kerbals rest**
 
