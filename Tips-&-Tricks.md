@@ -30,7 +30,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Keep EVAs short**
 
-    Going on EVA is a serious challenge for one's health, whether it is in the void of space, in a toxic atmosphere of Eve or under Kerbin's rains and snow (although the latter is just slightly better). Actually, your kerbal may die if he/she has to spend just two or three days on EVA. So try to do all your activities quickly, travel in pressurized rovers, and never ever abandon your guys and gals on a planet's surface.
+    Going on EVA is a serious challenge for one's health, whether it is in the void of space, in a toxic atmosphere of Eve or under Kerbin's rains and snow (although the latter is just slightly better). Actually, your kerbal may die if he/she has to spend just three or four days on EVA. So try to do all your activities quickly, travel in pressurized rovers, and never ever abandon your guys and gals on a planet's surface.
 
 1. **Use parts with factor multipliers**
 
