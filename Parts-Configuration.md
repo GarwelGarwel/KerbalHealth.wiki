@@ -9,8 +9,9 @@ The module has these fields. All are optional:
 * `crewCap`: How many kerbals this multiplier affects before its effect start diminishing. The more extra crew you have, the less effective the multiplier will be, the more of these you need to have on the ship. If no crew cap specified, the effect will not diminish.
 * `hpChangePerDay`: Flat HP change per day for affected crew members. `hpChangePerDay = 1` means that every affected crew member will gain 1 additional Health Point per day while this module is active.
 * `hpMarginalChangePerDay`: Marginal HP change for affected crew members. A positive value means that this percentage of lacking HP (i.e. MaxHP - CurrentHP) will be recovered every day. A negative value (not used in default configuration) means that this percentage of current HP will be lost every day. Note that this value is in percent, so `hpMarginalChangePerDay = 2` means that 2% will be regained.
-* `ecConsumption`: Electric Charge consumption per second while the module is active. If the vessel runs out of power, the module automatically shuts down. Click "Health Module" in part right-click menu to reactivate.
-* `ecConsumptionPerKerbal`: Electric Charge consumption per second for every affected kerbal while the module is active. Note that, by default, all vessel crew is affected, so you might end up with quite a big figure here for large ships. You may use `crewCap` to limit the number of kerbals that EC will be taken for.
+* `resource`: sets what resource is consumed by the module (if any). Default is "ElectricCharge".
+* `resourceConsumption`: Electric Charge (or another resource) consumption per second while the module is active. If the vessel runs out of the resource, the module automatically shuts down. Click "Health Module" in part right-click menu to reactivate.
+* `resourceConsumptionPerKerbal`: Electric Charge (or another resource) consumption per second for every affected kerbal while the module is active. Note that, by default, all vessel crew is affected, so you might end up with quite a big figure here for large ships. You may use `crewCap` to limit the number of kerbals that EC will be taken for.
 
 ## Example
 
@@ -22,14 +23,14 @@ This is the default configuration for the Cupola part:
 		{
 			name = ModuleKerbalHealth
 			hpMarginalChangePerDay = 1
-			ecConsumption = 3
+			resourceConsumption = 3
 		}
 		MODULE
 		{
 			name = ModuleKerbalHealth
-			ecConsumptionPerKerbal = 1
+			resourceConsumptionPerKerbal = 1
 			multiplyFactor = Overpopulation
 			multiplier = 0.5
-			crewCap = 1
+			crewCap = 2
 		}
 	}
