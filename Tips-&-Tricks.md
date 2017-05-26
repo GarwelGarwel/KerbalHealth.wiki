@@ -14,7 +14,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Give'em space!**
 
-    Crowded vessels is the single most important factor affecting your kerbals' health. The effect of this factor is proportional to the number of crew (including tourists) per available seats. In a fully occupied vessel, each kerbal will lose 6 Health Points (HP) per day to crowdedness; in a half-empty one, only 3 HP, and so on.
+    Crowded vessels is the single most important factor affecting your kerbals' health. The effect of this factor is proportional to the number of crew (including tourists) per available seats. In a fully occupied vessel, each kerbal will lose 5 Health Points (HP) per day to crowdedness; in a half-empty one, only 2.5 HP, and so on.
 
 1. **Stay connected**
 
@@ -39,3 +39,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 1. **Marginal bonuses can make your kerbals immortal (kind of)**
 
     Some advanced parts, including the stock Cupola, have so-called marginal health bonuses. A 1% bonus means that every affected kerbal will restore 1% of their lost health every day. So, if your kerbal has 70 HP out of 120, they will restore `(120 - 70) x 1% = 0.5` HP per day with this bonus. If you have enough parts with such bonuses and your vessel design is good enough, you can actually make kerbals gain health during a mission. The health will never reach 100% (because you still have negative factors), but it can stabilize on a certain acceptable level. You can see this level (if there is one) in the Health Report in the VAB/SPH window after → sign. Marginal bonuses usually affect the whole crew, but some mods' medibay parts only affect their dwellers.
+
+1. **Always have Plan B**
+
+    As in the real-world spaceflight, many things are unpredictable in Kerbal Health. Your kerbal can fall sick or have an unfortunate accident that may put your entire mission at risk. Sometimes, you can insure against it by having enough marginal health bonus, but sometimes you will have to consider aborting the mission and returning home before it's too late.
