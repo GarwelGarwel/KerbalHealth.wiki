@@ -4,7 +4,7 @@
 * Kerbals need time to recuperate at the KSC between flights to restore full health.
 * If a kerbal's health goes under 20%, he/she is exhausted and becomes a tourist. They will go back to work when health rises to 25%.
 * If a kerbal's health falls to 0, he/she dies!
-* Kerbals can unexpectedly fall sick, have health accidents or panic attacks: [[Events|prepare for contingencies]]!
+* Kerbals can unexpectedly fall sick, have health accidents or panic attacks: [[prepare for contingencies|Events]]!
 * Health Monitor lets you check on all your kerbals in KSC and in flight.
 * Health Report in Editor helps design comfy and healthy craft.
 * Compatibility patches support MKS and USI-LS patches.
