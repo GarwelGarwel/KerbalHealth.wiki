@@ -24,10 +24,11 @@ _Example: A 5-star kerbal (maximum HP = 150) currently has 50 Health Points and 
 
 As you see, this mechanics may allow some kerbals to stay relatively healthy for an unlimited time. It may look cheaty, but the point is that: (1) there should be a way to design long-term missions without spamming crew space, (2) it requires a lot of heavy, relatively high-tech parts and therefore is still difficult, (3) the balanced health level is usually far from 100% and may fall lower if circumstances change (e.g., new crew arrives and fills the station), (4) these bonuses require a lot of EC.
 
-## Parts with Health Effects
+## Stock Parts with Health Effects
 
 * Hitchhiker: -50% to Crowded for up to 4 kerbals, 1 EC/sec per kerbal
 * Mk1 Crew Cabin: -50% to Crowded for up to 2 kerbals, 1 EC/sec per kerbal
 * Mk2 Crew Cabin: -50% to Crowded for up to 4 kerbals, 1 EC/sec per kerbal
 * Mk3 Passenger Module: -50% to Crowded for up to 16 kerbals, 0.75 EC/kerbal
 * PPD-12 Cupola Module: +1% marginal change, -50% to Crowded for 2 kerbals, up to 5 EC/sec total
+* Mobile Processing Lab MPL-LG-2: -50% to Sickness effects, 2 EC/sec
