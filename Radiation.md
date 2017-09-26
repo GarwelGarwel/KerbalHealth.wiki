@@ -1,4 +1,4 @@
-**This chapter applies to Kerbal Health v1.0.0, which has not yet been released**
+*This chapter applies to Kerbal Health v1.0.0, which has not yet been released*
 
 # Radiation Effects
 
