@@ -12,6 +12,8 @@ The main radiation formula is this:
 
     Radiation = Exposure x (LocationCoefficient x CosmicRadiation + ArtificialRadiation)
 
+Exposure is measured in percent and is 100% by default. Kerbals on EVA are more vulnerable to radiation and have 1000% exposure. Exposure can be lowered with Shielding (see below).
+
 ## Cosmic Radiation
 
 Cosmic Radiation consists of Solar Radiation and Galactic Rays. Galactic radiation is uniform everywhere while solar radiation follows the square root law:
