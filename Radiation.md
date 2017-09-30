@@ -27,23 +27,30 @@ Artificial Radiation is created by certain parts. The stock game only contains o
 
 ## Location Modifiers
 
-The actual level of cosmic radiation that reaches the vessel depends on its altitude, presence of the atmosphere and whether it is on/near a planet or a moon. Here are the radiation levels in different locations, on a planet:
+The actual level of cosmic radiation that reaches the vessel depends on its altitude, presence of the atmosphere and whether it is on/near a planet or a moon. Here are the radiation levels in different locations, on a planet, at 1 AU from the Sun:
 - Interplanetary space: 10,000 bananas/day (100%)
 - In space high: 5,000 bananas/day (50%)
 - In space low: 1,000 bananas/day (10%)
-- High atmosphere: 200 bananas/day (2% = 20% stratosphere coefficient x 10% low space coefficient)
-- Low atmosphere and on the ground (if atmosphere is present): 10 bananas/day (1% troposphere coefficient x 10% low space coefficient)
-- On the ground of non-atmospheric planets: 1,000 bananas/day (10%, same as in space low)
+- High atmosphere: 200 bananas/day (2%)
+- Low atmosphere: 10 bananas/day (0.1%)
+- Altitude under 1% of body's radius (e.g. 6 km for Kerbin): 50% less radiation (e.g. 5 for Kerbin, 500 for a non-atmospheric planet)
 
 Moons don't have a magnetosphere of their own, so they have different values:
-- A non-atmospheric moon, regardless of situation: 5,000 bananas/day (50%, same as in space high for planets)
-- Atmospheric moon, flying high: 1,000 bananas/day (10% = 20% stratosphere coefficient x 50% high space coefficient)
-- Atmospheric moon, flying low and on the ground: 50 bananas/day (1% troposphere coefficient x 50% high space coefficient)
+- In space above a non-atmospheric moon: 5,000 bananas/day (50%, same as in space high for planets)
+- Atmospheric moon, flying high: 1,000 bananas/day (10%)
+- Atmospheric moon, flying low and on the ground: 50 bananas/day (1%)
+- Altitude under 1% of body's radius (e.g. 2 km for Moon): 50% less radiation (e.g. 2,500 for an airless moon)
 
-## Vessel Protection
+## Radiation Protection
 
-The only way to reduce the amount of radiation your kerbals receive is by reducing their Exposure with Shielding. Each level of Shielding reduces Exposure by half. Shielding is provided by certain craft parts: panels and heat shields, ablator is not required. Shielding of all the parts adds up; their location on the vessel is unimportant. Bigger vessels need more shielding:
+The only way to reduce the amount of radiation your kerbals receive is by reducing their Exposure with Shielding. The bigger the vessel, the more Shielding you will need, but you will never achieve 0% exposure due to diminishing returns:
 
     Exposure = 2 ^ (- Shielding x (CrewCapacity ^ (-2/3))
 
-Example: A simple 1-man pod with a 1.25m heat shield will have a shielding rating of 1 and an exposure of 50%. It means that 50% of radiation (both cosmic and artificial) will reach the kerbal inside. A shielding rating of 7 will bring this value to about 1% (because 2^-7=0.0078125). But a 2-seat vessel will require a shielding rating of 11 to achieve the same exposure. These figures are shown in the Health Report window in the Editor.
+*Example: A simple 1-man pod with a shielding rating of 1 will have an exposure of 50%. It means that 50% of radiation (both cosmic and artificial) will reach the kerbal inside. A shielding rating of 7 will bring this value to about 1% (because 2^-7=0.0078125). But a 2-seat vessel will require a shielding rating of 11 to achieve the same exposure. These figures are shown in the Health Report window in the Editor.*
+
+There are three ways to increase Shielding. First, it is provided by a special resource called, ehm, Radiation Shielding. You can add this resource to most crewed parts and to some others too. 1 unit of Radiation Shielding weighs 0.1 t and provides, you guessed it, 1 level of Shielding. Just note that, by default, this resource is empty, so you'll have to add it to the parts in the Editor if you want radiation protection.
+
+If it's not enough, Shielding is also provided by certain craft parts: heat shields (ablator is not required), panels and very large cargo bays. You can further strengthen them by adding more Radiation Shielding.
+
+Lastly, for the most creative, some other resources can also be used as radiation protection: Lead and Water (or WasteWater) at the moment. When used with right mods, it allows you to even produce your own makeshift shielding in-situ.
