@@ -2,7 +2,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Consider mission duration**
 
-    If your mission is short, i.e. less than about 7 days, you don't really need to worry about health, because your kerbals can make it. It is more than enough to visit Mun. In other cases you may need to add some extra delta V to reach your destination and return in time.
+    If your mission is short, i.e. less than about 7 days, you don't really need to worry about health, because your kerbals can make it. It is more than enough to visit Mun. In other cases you may decide to add some extra delta V to reach your destination and return in time.
 
 1. **Use high-level kerbals**
 
@@ -30,15 +30,19 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Keep EVAs short**
 
-    Going on EVA is a serious challenge for one's health, whether it is in the void of space, in a toxic atmosphere of Eve or under Kerbin's rains and snow (although the latter is just slightly better). Actually, your kerbal may die if he/she has to spend just three or four days on EVA. So try to do all your activities quickly, travel in pressurized rovers, and never ever abandon your guys and gals on a planet's surface.
+    Going on EVA is a serious challenge for one's health, whether it is in the void of space, in a toxic atmosphere of Eve or under Kerbin's rains and snow (although the latter is just slightly better). Prolonged EVA are also bad for long-term health, because the EVA suit provides very little protection against radiation. Actually, your kerbal may die if he/she has to spend more than a few days EVA. So try to do all your activities quickly, travel in pressurized rovers, and never ever abandon your guys and gals on a planet's surface.
 
 1. **Use parts with factor multipliers**
 
     Some parts (in stock game as well as in supported mods) provide multiplier bonuses to factors. For instance, a Hitchhiker Container lowers the effect of the Crowded factor by 50% for up to 4 kerbals. It means that if, for instance, you put 3 kerbals in the Hitchhiker (4 seats), they will lose only `6 x (3 / 4) x 50% = 2.25` HP per day due to crowdedness. Note that it only affects one specific factors and, if your vessel has more than 4 kerbals, the multiplier's effect will be scaled down. You can see parts' multiplier stats in the Editor. Just remember to activate relevant health modules and have enough EC!
 
-1. **Marginal bonuses can make your kerbals immortal (kind of)**
+1. **Recuperation bonuses can make your kerbals immortal (well, not really)**
 
-    Some advanced parts, including the stock Cupola, have so-called marginal health bonuses. A 1% bonus means that every affected kerbal will restore 1% of their lost health every day. So, if your kerbal has 70 HP out of 120, they will restore `(120 - 70) x 1% = 0.5` HP per day with this bonus. If you have enough parts with such bonuses and your vessel design is good enough, you can actually make kerbals gain health during a mission. The health will never reach 100% (because you still have negative factors), but it can stabilize on a certain acceptable level. You can see this level (if there is one) in the Health Report in the VAB/SPH window after → sign. Marginal bonuses usually affect the whole crew, but some mods' medibay parts only affect their dwellers.
+    Some advanced parts, including the stock Cupola, provide opportunities for kerbals to recuperate and restore their health. A 1% Recuperation bonus means that every affected kerbal will restore 1% of their lost health every day. So, if your kerbal has 70 HP out of 120, they will restore (120 - 70) x 1% = 0.5 HP per day with this bonus. If you have enough parts with such bonuses and your vessel's design is good enough, you can actually make kerbals gain health during a mission. The health will never reach 100% (because you still have negative factors), but it can stabilize on a certain acceptable level. You can see this level (if there is one) in the Health Report in the VAB/SPH window after → sign. Recuperation usually affect the whole crew, but some mods' medibay parts only affect their dwellers.
+
+1. **Mind the radiation**
+
+    Radiation is not your friend! Whenever your kerbals are a mission, their accumulated dose is increasing, lowering their maximum possible HP. If your mission is long, lies in interplanetary space and/or in above the magnetosphere, make sure you use enough radiation shielding to protect against the nasty rays. Crew pods are capable of being reinforced with some shielding (some are better than the others), but you can add more with construction panels, heat shields, and mk3 cargo bays.
 
 1. **Always have Plan B**
 
