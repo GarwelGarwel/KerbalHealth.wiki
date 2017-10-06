@@ -52,3 +52,7 @@ There are three ways to increase Shielding. First, it is provided by a special r
 If it's not enough, Shielding is also provided by certain craft parts: heat shields (ablator is not required), panels and very large cargo bays. You can further strengthen them by adding more Radiation Shielding.
 
 Lastly, for the most creative, some other resources can also be used as radiation protection: Lead and Water (or WasteWater) at the moment. When used with right mods, it allows you to even produce your own makeshift shielding in-situ.
+
+## See Also
+
+Use this [tool to calculate radiation effects](https://docs.google.com/spreadsheets/d/1uAGrzg9ACDa8Uhtq9Fa45t2zmLikVAC9YH13eZiFzHw/edit?usp=sharing). You need to copy it to your Google Drive or download it as an XLSX to be able to edit.
