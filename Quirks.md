@@ -166,12 +166,12 @@ In order to define conditions (or "logic") for an effect, you can use a set of n
 
 The following are keys that define logic:
 
-`inSOI` - the kerbal is in a Sphere of Influence of a particular body; use 'Home' to define the home body for compatibility with modded planetary systems
-`kerbalStatus` - the kerbal has a specific roster status ('Available', 'Assigned', 'Missing' or 'Dead')
-`missionTime` - the mission has begun at least this number of seconds ago (note that KSP resets time on undocking, EVA and in some other cases)
-`genderPresent` - at least one kerbal of the specified gender is in the same vessel (allowed values: 'Female', 'Male', 'Same', 'Other')
-`operator` - whether all the conditions are required (use 'all' or 'and', this is default) or just one of them (use 'any' or 'or') for the effect to be applied
-`inverse` - whether to invert the logic (a logical 'not' operator, default is 'false')
+* `inSOI` - the kerbal is in a Sphere of Influence of a particular body; use 'Home' to define the home body for compatibility with modded planetary systems
+* `kerbalStatus` - the kerbal has a specific roster status ('Available', 'Assigned', 'Missing' or 'Dead')
+* `missionTime` - the mission has begun at least this number of seconds ago (note that KSP resets time on undocking, EVA and in some other cases)
+* `genderPresent` - at least one kerbal of the specified gender is in the same vessel (allowed values: 'Female', 'Male', 'Same', 'Other')
+* `operator` - whether all the conditions are required (use 'all' or 'and', this is default) or just one of them (use 'any' or 'or') for the effect to be applied
+* `inverse` - whether to invert the logic (a logical 'not' operator, default is 'false')
 
 ### Example
 
