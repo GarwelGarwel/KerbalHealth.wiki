@@ -1,4 +1,4 @@
-When a kerbal levels up, there is a 20% chance (by default) that he or she will acquire a quirk. The chance sometimes depends on Courage and Stupidity values and some quirks are incompatible with one another.
+When a kerbal levels up, there is a 25% chance (by default) that he or she will acquire a quirk. The chance sometimes depends on Courage and Stupidity values and some quirks are incompatible with one another. Kerbals can have up to 2 quirks.
 
 If you install the mod mid-game, kerbals will "catch up" with their quirks. If you don't want them to suddenly acquire something nasty during a mission, make sure the default setting "Award on Missions" is on.
 
@@ -119,3 +119,99 @@ Less likely for Courageous kerbals
 
 - 50% Assigned factor effect
 - 50% KSC factor effect
+
+## Custom Quirks
+
+You can add, change or remove quirks either by editing the KerbalHealth.cfg file or with Module Manager patches (recommended). Quirks are defined in `HEALTH_QUIRK` nodes. The following keys are allowed:
+
+- `name` (required) - the internal name of the quirk, must be unique
+- `title` - displayed name of the quirk, defaults to `name` if skipped
+- `description` - textual in-game description of the quirk
+- `visible` - whether quirk is displayed in the Health Monitor and the messages (default is true)
+- `minLevel` - minimum experience level required to get the quirk
+- `incompatibleWith` (can be used multiple times) - the quirk can't be awarded to the kerbal, who already has one of the incompatible ones
+- `courageWeight` - a kerbal with 100% Courage has this time more chances of getting the quirk than a kerbal with 0% Courage (default = 1); it doesn't affect average probability of the quirk
+- `stupidityWeight` - a kerbal with 100% Stupidity has this time more chances of getting the quirk than a kerbal with 0% Courage (default = 1); it doesn't affect average probability of the quirk
+
+### Effects
+
+Inside the `HEALTH_QUIRK` node, there should be one or more `EFFECT` nodes that define what the quirk actually does. These are the possible effects (most of them are multipliers and are 1 by default):
+
+* `maxHP` - max HP multiplier
+* `maxHPBonus` - max HP additive (0 by default)
+* `exhaustedStart` - multiplier of threshold for start of Exhaustion condition
+* `exhaustedEnd` - multiplier of threshold for end of Exhaustion condition
+* `exposure` - radiation Exposure multiplier
+* `hpChangePerDay` - raw change of HP per day (0 by default)
+* `recuperation` - Health Recuperation, in percentage points (0 by default)
+* `decay` - Health Decay, in percentage points (0 by default)
+* `multiplier` - health factor multiplier, applied after all multipliers provided by vessel parts
+* `multiplyFactor` - name of the factor, to whcih the `multiplier` is applied (default is 'All')
+* `space` - additional living space (0 by default)
+* `shielding` - additional radiation shielding (affects Exposure, but is additive, 0 by default)
+* `radioactivity` - additional radiation (0 by default)
+* `accidentChange` - Accident event chance multiplier
+* `panicAttackChance` - Panic Attack event chance multiplier
+* `sicknessChance` - getting infected and sick event chance multiplier
+* `cureChance` - sickness cure event chance multiplier
+* `loseImmunityChance` - loss of sickness immunity event chance multiplier
+
+Each of the effects is applied independently from the others and can have its own logic. For instance, one effect will only apply in a SOI of a particular body, another one during a specific period of time and the third one will apply in all cases (this is the default). It means that you should have at least three `EFFECT` nodes, one for each of these effects.
+
+In order to define conditions (or "logic") for an effect, you can use a set of nested `LOGIC` nodes inside `EFFECT` nodes. The `EFFECT` node itself is also treated as a `LOGIC` node.
+
+*Note: You may include as many `LOGIC` nodes as you want and for any depth, but keep in mind performance considerations: each of the conditions is checked for every kerbal with the given quirk at every health update (normally every 10 seconds).*
+
+The following are keys that define logic:
+
+`inSOI` - the kerbal is in a Sphere of Influence of a particular body; use 'Home' to define the home body for compatibility with modded planetary systems
+`kerbalStatus` - the kerbal has a specific roster status ('Available', 'Assigned', 'Missing' or 'Dead')
+`missionTime` - the mission has begun at least this number of seconds ago (note that KSP resets time on undocking, EVA and in some other cases)
+`genderPresent` - at least one kerbal of the specified gender is in the same vessel (allowed values: 'Female', 'Male', 'Same', 'Other')
+`operator` - whether all the conditions are required (use 'all' or 'and', this is default) or just one of them (use 'any' or 'or') for the effect to be applied
+`inverse` - whether to invert the logic (a logical 'not' operator, default is 'false')
+
+### Example
+
+```
+HEALTH_QUIRK
+{
+	name = Adventurous
+	incompatibleWith = Homely
+	courageWeight = 2
+	EFFECT
+	{
+		multiplyFactor = Assigned
+		multiplier = 0.6
+		inSOI = Sun
+	}
+	EFFECT
+	{
+		multiplyFactor = Assigned
+		multiplier = 0.4
+		operator = Or
+		inverse = True
+		LOGIC
+		{
+			inSOI = Sun
+		}
+		LOGIC
+		{
+			inSOI = Home
+		}
+		LOGIC
+		{
+			inSOI = Mun
+		}
+		LOGIC
+		{
+			inSOI = Minmus
+		}
+	}
+	EFFECT
+	{
+		multiplyFactor = Home
+		multiplier = 0.5
+	}
+}
+```
