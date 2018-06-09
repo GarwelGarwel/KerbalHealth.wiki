@@ -156,6 +156,8 @@ Inside the `HEALTH_QUIRK` node, there should be one or more `EFFECT` nodes that 
 * `cureChance` - sickness cure event chance multiplier
 * `loseImmunityChance` - loss of sickness immunity event chance multiplier
 
+### Logic
+
 Each of the effects is applied independently from the others and can have its own logic. For instance, one effect will only apply in a SOI of a particular body, another one during a specific period of time and the third one will apply in all cases (this is the default). It means that you should have at least three `EFFECT` nodes, one for each of these effects.
 
 In order to define conditions (or "logic") for an effect, you can use a set of nested `LOGIC` nodes inside `EFFECT` nodes. The `EFFECT` node itself is also treated as a `LOGIC` node.
@@ -215,3 +217,10 @@ HEALTH_QUIRK
 	}
 }
 ```
+
+In this example, the quirk called 'Adventurous' cannot be assigned to a kerbal that has a 'Homely' quirk. A kerbal with 100% Courage is also 2x as likely to get this one than one with 0% Courage.
+
+This quirk has three effects:
+- 'Assigned' factor is multiplied by 0.6 (i.e. 60%), when the kerbal is in the SOI of the Sun
+- 'Assigned' factor is multiplied by 0.4 (i.e. 40%), when one of the following (note `operator = Or`) is false (note `inverse = True`): the kerbal is in the SOI of the Sun, of the home planet (i.e. Kerbin or Earth if you play in the Solar System), of the Mun or Minmus. In other words, this quirk is applied everywhere except these SOIs.
+- 'Home' factor is multiplied by 0.5, always.
