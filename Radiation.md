@@ -30,18 +30,18 @@ Location Coefficient determines the fraction of cosmic radiation that reaches yo
 ### Magnetospheres
 
 Most planets and some moons have magnetospheres that stop some radiation. Kerbin's magnetosphere is considered standard and it works as follows:
-- In space high: 50%
-- In space low: 10%
+- In space high (i.e. below 160 km): 50% of cosmic radiation reaches the vessel
+- In space low (above 160 km): 10% of cosmic radiation reaches the vessel
 
-Some celestial bodies have stronger magnetospheres and some have weaker or none (see below). Moons by default lack a magnetosphere of their own. However, magnetospeheres' effects are additive (or rather, multiplicative): if you are in a SOI of a moon that has a magnetosphere, its Location Coefficient will be multiplied by that of its parent planet. See a table below for data on stock celestial bodies.
+Some celestial bodies have stronger magnetospheres and some have weaker or none (see below). Moons by default lack a magnetosphere of their own. However, magnetospheres' effects are additive (or rather, multiplicative): if you are in a SOI of a moon that has a magnetosphere, its Location Coefficient will be multiplied by that of its parent planet. See a table below for data on stock celestial bodies.
 
 ### Atmospheres
 
 Atmosphere is usually very effective in shielding the surface from radiation (high atmosphere less so than low atmosphere). Kerbin is again considered standard with the following effects:
-- Stratosphere (flying high): 30%
-- Troposphere (flying low): 2%
+- Stratosphere (flying high): 30% of radiation passes through
+- Troposphere (flying low): 2% of radiation passes through
 
-Note that these numbers are multiplied by the planet's low magnetosphere coefficients. So, if in Kerbin's case in-space low coefficient is 10%, only 3% of cosmic radiation will reach the vessel in the upper atmosphere and only 0.2% in the lower. Again, some planets and moons have thicker atmospheres than Kerbin and some have thinner.
+Note that these numbers are multiplied by the planet's magnetosphere effects. So, as in Kerbin's case in-space low coefficient is 10%, only 3% of cosmic radiation will reach the vessel in the upper atmosphere and only 0.2% in the lower. Again, some planets and moons have thicker atmospheres than Kerbin and some have thinner.
 
 ### Occlusion
 
