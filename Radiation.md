@@ -49,54 +49,18 @@ A celestial body itself is the best radiation shield and prevents all radiation 
 
 ### Celestial body coefficients, combined
 
-Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the table for stock bodies assuming default radiation settings.
+Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the list of stock bodies assuming default radiation settings.
 
-* Moho
-
-** Magnetosphere strength: 1
-** In space high: 50%
-** In space low: 10%
-
-* Eve
-** Magnetosphere strength: 0.5
-** In space high: 71%
-** In space low: 32%
-** Atmospheric absorption: 2
-** Stratosphere: 2.8% (including magnetosphere's effect)
-** Troposphere: 0.01%
-* Kerbin
-** Magnetosphere strength: 1
-** In space high: 50%
-** In space low: 10%
-** Atmospheric absorption: 1
-** Stratosphere: 3%
-** Troposphere: 0.2%
-* Duna
-** Magnetosphere strength: 0
-** In space high: 100%
-** In space low: 100%
-** Atmospheric absorption: 0.25
-** Stratosphere: 84%
-** Troposphere: 38%
-* Dres
-** Magnetosphere strength: 0
-** In space high: 100%
-** In space low: 100%
-* Jool
-** Magnetosphere strength: 2.5
-** In space high: 18%
-** In space low: 0.3%
-** Atmospheric absorption: 1
-** Stratosphere: 0.1%
-** Troposphere: 0.01%
-* Tylo
-** Magnetosphere strength: 0.5
-** In space high: 71%
-** In space low: 32%
-* Eeloo
-** Magnetosphere strength: 0.2
-** In space high: 87%
-** In space low: 63%
+|Body       |Magnetosphere Strength|In Space High|In Space Low|Atmospheric Absorption|Stratosphere|Troposphere|
+|-----------|----------------------|-------------|------------|----------------------|------------|-----------|
+|Moho       |1                     |50%          |10%         |-|-|-|
+|Eve|0.5|71%|32%|2|2.8%|0.01%|
+|Kerbin|1|50%|10%|1|3%|0.2%|
+|Duna|0|100%|100%|0.25|84%|38%|
+|Dres|0|100%|100%|-|-|-|
+|Jool|2.5|18%|0.3%|1|0.1%|0.01%|
+|Tylo|0.5|71%|32%|
+|Eeloo|0.2|87%|63%|-|-|-|
 
 ## Radiation Protection
 
