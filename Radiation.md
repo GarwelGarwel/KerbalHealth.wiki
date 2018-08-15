@@ -16,7 +16,7 @@ Exposure is measured in percent and is 100% by default. Kerbals on EVA are more 
 
 Cosmic Radiation consists of Solar Radiation and Galactic Rays. Galactic radiation is uniform everywhere while solar radiation follows the square root law:
 
-    SolarRadiation = NominalSolarRadiation x SunDistance ^ (-2),
+    SolarRadiation = NominalSolarRadiation x Sqrt(SunDistance),
 where SunDistance is measured in Astronomic Units (distance from the Sun to the home planet). At 1 AU from the Sun, both solar and galactic radiation are 5,000 bananas/day each.
 
 ### Artificial Radiation
