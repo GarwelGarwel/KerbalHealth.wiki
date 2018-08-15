@@ -25,19 +25,76 @@ Artificial Radiation is created by certain parts. The stock game only contains o
 
 ## Location Modifiers
 
-The actual level of cosmic radiation that reaches the vessel depends on its altitude, presence of the atmosphere and whether it is on/near a planet or a moon. Here are the radiation levels in different locations, on a planet, at 1 AU from the Sun:
-- Interplanetary space: 10,000 bananas/day (100%)
-- In space high: 5,000 bananas/day (50%)
-- In space low: 1,000 bananas/day (10%)
-- High atmosphere: 200 bananas/day (2%)
-- Low atmosphere: 10 bananas/day (0.1%)
-- Altitude under 1% of body's radius (e.g. 6 km for Kerbin): 50% less radiation (e.g. 5 for Kerbin, 500 for a non-atmospheric planet)
+Location Coefficient determines the fraction of cosmic radiation that reaches your vessel: the lower, the better. It is always 1 (or 100%) in interplanetary space, but elsewhere it can be reduced by magnetosphere, atmosphere and occlusion.
 
-Moons don't have a magnetosphere of their own, so they have different values:
-- In space above a non-atmospheric moon: 5,000 bananas/day (50%, same as in space high for planets)
-- Atmospheric moon, flying high: 1,000 bananas/day (10%)
-- Atmospheric moon, flying low and on the ground: 50 bananas/day (1%)
-- Altitude under 1% of body's radius (e.g. 2 km for Moon): 50% less radiation (e.g. 2,500 for an airless moon)
+### Magnetospheres
+
+Most planets and some moons have magnetospheres that stop some radiation. Kerbin's magnetosphere is considered standard and it works as follows:
+- In space high: 50%
+- In space low: 10%
+
+Some celestial bodies have stronger magnetospheres and some have weaker or none (see below). Moons by default lack a magnetosphere of their own. However, magnetospeheres' effects are additive (or rather, multiplicative): if you are in a SOI of a moon that has a magnetosphere, its Location Coefficient will be multiplied by that of its parent planet. See a table below for data on stock celestial bodies.
+
+### Atmospheres
+
+Atmosphere is usually very effective in shielding the surface from radiation (high atmosphere less so than low atmosphere). Kerbin is again considered standard with the following effects:
+- Stratosphere (flying high): 30%
+- Troposphere (flying low): 2%
+
+Note that these numbers are multiplied by the planet's low magnetosphere coefficients. So, if in Kerbin's case in-space low coefficient is 10%, only 3% of cosmic radiation will reach the vessel in the upper atmosphere and only 0.2% in the lower. Again, some planets and moons have thicker atmospheres than Kerbin and some have thinner.
+
+### Occlusion
+
+A celestial body itself is the best radiation shield and prevents all radiation from passing through it. So the closer you are to it, the more radiation will be stopped by the planet or moon. On the surface (sea level), it will be 50%. Note that Kerbal Health doesn't take day or night time into account.
+
+### Celestial body coefficients, combined
+
+Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the table for stock bodies assuming default radiation settings.
+
+* Moho
+** Magnetosphere strength: 1
+** In space high: 50%
+** In space low: 10%
+* Eve
+** Magnetosphere strength: 0.5
+** In space high: 71%
+** In space low: 32%
+** Atmospheric absorption: 2
+** Stratosphere: 2.8% (including magnetosphere's effect)
+** Troposphere: 0.01%
+* Kerbin
+** Magnetosphere strength: 1
+** In space high: 50%
+** In space low: 10%
+** Atmospheric absorption: 1
+** Stratosphere: 3%
+** Troposphere: 0.2%
+* Duna
+** Magnetosphere strength: 0
+** In space high: 100%
+** In space low: 100%
+** Atmospheric absorption: 0.25
+** Stratosphere: 84%
+** Troposphere: 38%
+* Dres
+** Magnetosphere strength: 0
+** In space high: 100%
+** In space low: 100%
+* Jool
+** Magnetosphere strength: 2.5
+** In space high: 18%
+** In space low: 0.3%
+** Atmospheric absorption: 1
+** Stratosphere: 0.1%
+** Troposphere: 0.01%
+* Tylo
+** Magnetosphere strength: 0.5
+** In space high: 71%
+** In space low: 32%
+* Eeloo
+** Magnetosphere strength: 0.2
+** In space high: 87%
+** In space low: 63%
 
 ## Radiation Protection
 
