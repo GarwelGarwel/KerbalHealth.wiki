@@ -52,9 +52,11 @@ A celestial body itself is the best radiation shield and prevents all radiation 
 Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the table for stock bodies assuming default radiation settings.
 
 * Moho
- * Magnetosphere strength: 1
- * In space high: 50%
- * In space low: 10%
+
+** Magnetosphere strength: 1
+** In space high: 50%
+** In space low: 10%
+
 * Eve
 ** Magnetosphere strength: 0.5
 ** In space high: 71%
