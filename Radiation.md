@@ -53,14 +53,14 @@ Many planets and moons have their own health configuration that determines the s
 
 |Body       |Magnetosphere Strength|In Space High|In Space Low|Atmospheric Absorption|Stratosphere|Troposphere|
 |-----------|----------------------|-------------|------------|----------------------|------------|-----------|
-|Moho       |1                     |50%          |10%         |-|-|-|
+|Moho|1|50%|10%||||
 |Eve|0.5|71%|32%|2|2.8%|0.01%|
 |Kerbin|1|50%|10%|1|3%|0.2%|
 |Duna|0|100%|100%|0.25|84%|38%|
-|Dres|0|100%|100%|-|-|-|
+|Dres|0|100%|100%||||
 |Jool|2.5|18%|0.3%|1|0.1%|0.01%|
-|Tylo|0.5|71%|32%|
-|Eeloo|0.2|87%|63%|-|-|-|
+|Tylo|0.5|71%|32%||||
+|Eeloo|0.2|87%|63%||||
 
 ## Radiation Protection
 
