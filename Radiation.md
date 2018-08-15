@@ -1,6 +1,6 @@
 ## Radiation Effects
 
-Radiation in Kerbal Health accumulates and gradually but permanently reduces maximum Health Points that a kerbal can have. Radiation is measured in banana equivalent doses (bananas, for short) per day. By default, 1e7 (10,000,000) bananas reduce max HP by 25%. Therefore, 4e7 bananas will kill any kerbal, even if his/her health is full. As of v.1.0.0, there is no way to reduce accumulated dose, so watch it carefully!
+Radiation in Kerbal Health accumulates and gradually but permanently reduces maximum Health Points that a kerbal can have. Radiation is measured in banana equivalent doses (bananas, for short) per day. By default, 1e7 (10,000,000) bananas reduce max HP by 25%. Therefore, 4e7 bananas will kill any kerbal, even if his/her health is full. As of v.1.2.1, there is no way to reduce accumulated dose, so watch it carefully!
 
 ## Sources of Radiation
 
