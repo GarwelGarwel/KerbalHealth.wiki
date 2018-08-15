@@ -49,7 +49,7 @@ A celestial body itself is the best radiation shield and prevents all radiation 
 
 ### Celestial body coefficients, combined
 
-Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the list of stock bodies assuming default radiation settings.
+Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the list of stock bodies assuming default radiation settings. Note that here stratosphere and troposphere coefficients are shown taking magnetosphere's effects into account, for your convenience.
 
 |Body       |Magnetosphere Strength|In Space High|In Space Low|Atmospheric Absorption|Stratosphere|Troposphere|
 |-----------|----------------------|-------------|------------|----------------------|------------|-----------|
