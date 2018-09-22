@@ -3,14 +3,15 @@ Health factors is what changes a kerbal's health. They can be of two types: ordi
 ## Ordinary Health Factors
 
 * Assigned (kerbal is on a mission): -0.5 HP/day
-* Crowded (scaled in proportion to crew/capacity ratio): -5 HP/day for a full vessel
+* Confinement (scaled in proportion to crew/capacity ratio): -5 HP/day for a full vessel
 * Loneliness (only 1 kerbal on the vessel, badass kerbals immune): -1 HP/day
 * Microgravity (orbital/suborbital flight or under 0.1 g conditions, e.g. Minmus): -0.5 HP/day
 * EVA: -10 HP/day (don't abandon your kerbals outside for long!)
-* Sickness (if kerbal is marked as Sick): -5 HP/day
 * Connected (having a working CommNet to home): +0.5 HP/day
 * Home (at Kerbin at altitude of under 18 km): +2 HP/day
 * KSC (kerbal is recuperating in KSC, i.e. available): +5 HP/day
+
+If a kerbal acquires one or more [[health conditions|Conditions & Events]], the Conditions factor will also come into play.
 
 ## Health Multipliers
 
