@@ -1,3 +1,5 @@
+*This section needs to be updated for Kerbal Health 1.3*
+
 Kerbals can now have infectious diseases. The life cycle of such a sickness is as follows:
 
 1. **OK.** The kerbal is healthy, but vulnerable to an infection.
