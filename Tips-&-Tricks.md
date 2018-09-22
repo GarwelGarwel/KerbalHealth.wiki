@@ -14,7 +14,7 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Give'em space!**
 
-    Crowded vessels is the single most important factor affecting your kerbals' health. The effect of this factor is proportional to the number of crew (including tourists) per available seats. In a fully occupied vessel, each kerbal will lose 5 Health Points (HP) per day to crowdedness; in a half-empty one, only 2.5 HP, and so on.
+    Confinement is the single most important factor affecting your kerbals' health. The effect of this factor is proportional to the number of crew (including tourists) per available living space. Some parts are more spacious than the others; bigger and more expensive parts are generally better as well as those solely dedicated to habitation.
 
 1. **Stay connected**
 
@@ -34,11 +34,11 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Use parts with factor multipliers**
 
-    Some parts (in stock game as well as in supported mods) provide multiplier bonuses to factors. For instance, a Hitchhiker Container lowers the effect of the Crowded factor by 50% for up to 4 kerbals. It means that if, for instance, you put 3 kerbals in the Hitchhiker (4 seats), they will lose only `6 x (3 / 4) x 50% = 2.25` HP per day due to crowdedness. Note that it only affects one specific factors and, if your vessel has more than 4 kerbals, the multiplier's effect will be scaled down. You can see parts' multiplier stats in the Editor. Just remember to activate relevant health modules and have enough EC!
+    Some parts (in stock game as well as in supported mods) provide multiplier bonuses to factors. For instance, a Hitchhiker Container lowers the effect of the Confinement factor by 60% for up to 4 kerbals. It means that if, for instance, you put 3 kerbals in the Hitchhiker (1.6 living space), they will lose `6 x (3 / 1.6) x 40% = 4.5` HP per day due to crowdedness. Note that it only affects one specific factor and, if your vessel has more than 4 kerbals, the multiplier's effect will be scaled down. You can see parts' multiplier stats in the Editor. Just remember to activate relevant health modules and have enough EC!
 
 1. **Recuperation bonuses can make your kerbals immortal (well, not really)**
 
-    Some advanced parts, including the stock Cupola, provide opportunities for kerbals to recuperate and restore their health. A 1% Recuperation bonus means that every affected kerbal will restore 1% of their lost health every day. So, if your kerbal has 70 HP out of 120, they will restore (120 - 70) x 1% = 0.5 HP per day with this bonus. If you have enough parts with such bonuses and your vessel's design is good enough, you can actually make kerbals gain health during a mission. The health will never reach 100% (because you still have negative factors), but it can stabilize on a certain acceptable level. You can see this level (if there is one) in the Health Report in the VAB/SPH window after → sign. Recuperation usually affect the whole crew, but some mods' medibay parts only affect their dwellers.
+    Some advanced parts, including the stock Cupola, provide opportunities for kerbals to recuperate and restore their health. A 1% Recuperation bonus means that every affected kerbal will restore 1% of their lost health every day. So, if your kerbal has 70 HP out of 120, they will restore (120 - 70) x 1% = 0.5 HP per day with this bonus. If you have enough parts with such bonuses and your vessel's design is good enough, you can actually make kerbals restore some health during a mission. The health will never reach 100% (because you still have negative factors), but it can stabilize on a certain acceptable level. You can see this level (if there is one) in the Health Report in the VAB/SPH window after → sign. Recuperation usually affects the whole vessel's crew, but some mods' medibay parts only affect their dwellers.
 
 1. **Mind the radiation**
 
@@ -46,4 +46,4 @@ Here are some tips how to keep your kerbals healthy with Kerbal Health. They are
 
 1. **Always have Plan B**
 
-    As in the real-world spaceflight, many things are unpredictable in Kerbal Health. Your kerbal can fall sick or have an unfortunate accident that may put your entire mission at risk. Sometimes, you can insure against it by having enough marginal health bonus, but sometimes you will have to consider aborting the mission and returning home before it's too late.
+    As in the real-world spaceflight, many things are unpredictable in Kerbal Health. Your kerbal can fall sick or have an unfortunate accident that may put your entire mission at risk. Moreover, some initially mild health conditions can deteriorate into very dangerous ones. Sometimes you can insure against it by having enough marginal health bonus, but sometimes you will have to consider aborting the mission and returning home before it's too late.
