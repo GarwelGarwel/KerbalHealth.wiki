@@ -1,6 +1,6 @@
 ## Radiation Effects
 
-Radiation in Kerbal Health accumulates and gradually but permanently reduces maximum Health Points that a kerbal can have. Radiation is measured in banana equivalent doses (bananas, for short) per day. By default, 1e7 (10,000,000) bananas reduce max HP by 25%. Therefore, 4e7 bananas will kill any kerbal, even if his/her health is full. As of v.1.2.1, there is no way to reduce accumulated dose, so watch it carefully!
+Radiation in Kerbal Health accumulates and gradually but permanently reduces maximum Health Points that a kerbal can have. Radiation is measured in banana equivalent doses (bananas, for short) per day. By default, 1e7 (10,000,000) bananas reduce max HP by 10%. Therefore, 4e7 bananas will kill any kerbal, even if his/her health is full.
 
 ## Sources of Radiation
 
@@ -21,7 +21,7 @@ where SunDistance is measured in Astronomic Units (distance from the Sun to the 
 
 ### Artificial Radiation
 
-Artificial Radiation is created by certain parts. The stock game only contains one such part: NERV engine, which produces 250 bananas/day. RTGs are not radioactive, because they use Plutonium-238, which is much safer than Uranium. You can check a part's radioactivity by holding mouse over it in the Editor.
+Artificial Radiation is created by certain parts. The stock game only contains one such part: NERV engine, which produces 500 bananas/day. RTGs are not radioactive, because they use Plutonium-238, which is much safer than Uranium. You can check a part's radioactivity by holding mouse over it in the Editor.
 
 ## Location Modifiers
 
@@ -30,37 +30,26 @@ Location Coefficient determines the fraction of cosmic radiation that reaches yo
 ### Magnetospheres
 
 Most planets and some moons have magnetospheres that stop some radiation. Kerbin's magnetosphere is considered standard and it works as follows:
-- In space high (i.e. below 160 km): 50% of cosmic radiation reaches the vessel
-- In space low (above 160 km): 10% of cosmic radiation reaches the vessel
+- In space high (i.e. below 160 km): 30% of cosmic radiation reaches the vessel
+- In space low (above 160 km): 20% of cosmic radiation reaches the vessel
 
 Some celestial bodies have stronger magnetospheres and some have weaker or none (see below). Moons by default lack a magnetosphere of their own. However, magnetospheres' effects are additive (or rather, multiplicative): if you are in a SOI of a moon that has a magnetosphere, its Location Coefficient will be multiplied by that of its parent planet. See a table below for data on stock celestial bodies.
 
 ### Atmospheres
 
 Atmosphere is usually very effective in shielding the surface from radiation (high atmosphere less so than low atmosphere). Kerbin is again considered standard with the following effects:
-- Stratosphere (flying high): 30% of radiation passes through
-- Troposphere (flying low): 2% of radiation passes through
+- Stratosphere (flying high): 20% of radiation passes through
+- Troposphere (flying low): 1% of radiation passes through
 
-Note that these numbers are multiplied by the planet's magnetosphere effects. So, as in Kerbin's case in-space low coefficient is 10%, only 3% of cosmic radiation will reach the vessel in the upper atmosphere and only 0.2% in the lower. Again, some planets and moons have thicker atmospheres than Kerbin and some have thinner.
+Note that these numbers are multiplied by the planet's magnetosphere effects. So in Kerbin's case, where in-space low coefficient is 20%, only 4% of cosmic radiation will reach the vessel in the upper atmosphere and merely 0.2% in the lower. Again, some planets and moons have thicker atmospheres than Kerbin and some have thinner.
 
 ### Occlusion
 
 A celestial body itself is the best radiation shield and prevents all radiation from passing through it. So the closer you are to it, the more radiation will be stopped by the planet or moon. On the surface (sea level), it will be 50%. Note that Kerbal Health doesn't take day or night time into account.
 
-### Celestial body coefficients, combined
+### Measuring Radiation
 
-Many planets and moons have their own health configuration that determines the strength of their magnetospheres and shielding effects of their atmospheres. Both these values are exponential. This is defined in the KerbalHealth.cfg file and can be changed manually or with MM patches. Below is the list of stock bodies assuming default radiation settings. Note that here stratosphere and troposphere coefficients are shown taking magnetosphere's effects into account, for your convenience.
-
-|Body       |Magnetosphere Strength|In Space High|In Space Low|Atmospheric Absorption|Stratosphere|Troposphere|
-|-----------|----------------------|-------------|------------|----------------------|------------|-----------|
-|Moho|1|50%|10%||||
-|Eve|0.5|71%|32%|2|2.8%|0.01%|
-|Kerbin|1|50%|10%|1|3%|0.2%|
-|Duna|0|100%|100%|0.25|84%|38%|
-|Dres|0|100%|100%||||
-|Jool|2.5|18%|0.3%|1|0.1%|0.01%|
-|Tylo|0.5|71%|32%||||
-|Eeloo|0.2|87%|63%||||
+Since version 1.3, there is a way to check radiation level in a certain location before sending in your kerbals. Some parts now include a magnetometer and/or a Geiger counter. The latter measures current cosmic radiation in bananas while the former only measures the percentage of radiation blocked by the magnetosphere(s), i.e. not taking into account atmospheric and occlusion factors. This feature is provided by relevant parts in DMagic Orbital Science and KSP-IE mods (as well as some other mods). If you don't have those, some advanced probe cores will have these modules included.
 
 ## Radiation Protection
 
@@ -70,8 +59,8 @@ The only way to reduce the amount of radiation your kerbals receive is by reduci
 
 *Example: A simple 1-man pod with a shielding rating of 1 will have an exposure of 50%. It means that 50% of radiation (both cosmic and artificial) will reach the kerbal inside. A shielding rating of 7 will bring this value to about 1% (because 2^-7=0.0078125). But a 2-seat vessel will require a shielding rating of 11 to achieve the same exposure. These figures are shown in the Health Report window in the Editor.*
 
-There are three ways to increase Shielding. First, it is provided by a special resource called, ehm, Radiation Shielding. You can add this resource to most crewed parts and to some others too. 1 unit of Radiation Shielding weighs 0.1 t and provides, you guessed it, 1 level of Shielding. Just note that, by default, this resource is empty, so you'll have to add it to the parts in the Editor if you want radiation protection.
+There are three ways to increase Shielding. First, it is provided by a special resource called, well, Radiation Shielding. You can add this resource to most crewed parts and to some others too. 1 unit of Radiation Shielding weighs 0.1 t and provides, you guessed it, 1 level of Shielding. Just note that, by default, this resource is empty, so you'll have to add it to the parts in the Editor if you want radiation protection.
 
 If it's not enough, Shielding is also provided by certain craft parts: heat shields (ablator is not required), panels and very large cargo bays. You can further strengthen them by adding more Radiation Shielding.
 
-Lastly, for the most creative, some other resources can also be used as radiation protection: Lead and Water (or WasteWater) at the moment. When used with right mods, it allows you to even produce your own makeshift shielding in-situ.
+Lastly, for the most creative, some other resources can also be used as radiation protection: Lead, Water (or WasteWater) as well as water-containing Supplies and Mulch (used by USI-LS) at the moment. When used with right mods, it allows you to even produce your own makeshift shielding in-situ.
