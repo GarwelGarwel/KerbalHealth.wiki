@@ -27,9 +27,9 @@ As you see, this mechanics may allow some kerbals to stay relatively healthy ind
 
 ## Stock Parts with Health Effects
 
-* Hitchhiker: 0.375x to Crowded for up to 4 kerbals, 2.5 EC/sec per kerbal
-* Mk1 Crew Cabin: 0.50x to Crowded for up to 2 kerbals, 2.5 EC/sec per kerbal
-* Mk2 Crew Cabin: 0.50x to Crowded for up to 4 kerbals, 2 EC/sec per kerbal
-* Mk3 Passenger Module: 0.50x to Crowded for up to 16 kerbals, 2 EC/kerbal
-* PPD-12 Cupola Module: 1% Recuperation, 0.50x to Crowded for up to 2 kerbals, up to 4 EC/sec per kerbal
+* Hitchhiker: 0.375x to Confinement for up to 4 kerbals, 2.5 EC/sec per kerbal
+* Mk1 Crew Cabin: 0.50x to Confinement for up to 2 kerbals, 2.5 EC/sec per kerbal
+* Mk2 Crew Cabin: 0.50x to Confinement for up to 4 kerbals, 2 EC/sec per kerbal
+* Mk3 Passenger Module: 0.50x to Confinement for up to 16 kerbals, 2 EC/kerbal
+* PPD-12 Cupola Module: 1% Recuperation, 0.50x to Confinement for up to 2 kerbals, up to 4 EC/sec per kerbal
 * Mobile Processing Lab MPL-LG-2: 0.50x to Sickness effects for up to 2 kerbals (part crew only), 2 EC/sec per kerbal
