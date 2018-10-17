@@ -4,7 +4,7 @@ Radiation in Kerbal Health accumulates and gradually but permanently reduces max
 
 ## Sources of Radiation
 
-There are two types of radiation in Kerbal Health: cosmic radiation and artificial radiation. The former affects all assigned kerbals, but its strength depends on the location of the vessel. Artificial radiation is produced by certain craft parts such as nuclear engines and reactors.
+There are two types of radiation in Kerbal Health: cosmic radiation and artificial radiation. The former affects all assigned kerbals, but its strength depends on the location of the vessel. Artificial radiation is produced by certain craft parts such as nuclear engines and reactors. Finally, some celestial bodies may be radioactive on their own (but this is extremely rare).
 
 The main radiation formula is this:
 
@@ -46,6 +46,11 @@ Note that these numbers are multiplied by the planet's magnetosphere effects. So
 ### Occlusion
 
 A celestial body itself is the best radiation shield and prevents all radiation from passing through it. So the closer you are to it, the more radiation will be stopped by the planet or moon. On the surface (sea level), it will be 50%. Note that Kerbal Health doesn't take day or night time into account.
+
+### Radioactive Planets
+
+Some celestial bodies may emit radiation. It means that the closer you get to the surface, the higher dose your kerbals receive. This radiation negates atmospheric and magnetosphere effects, but can still be reduced by ship's shielding. As of 
+v1.3.1, only one celestial body in Outer Planets Mod uses this feature, but more might be added by planet pack authors.
 
 ### Measuring Radiation
 
