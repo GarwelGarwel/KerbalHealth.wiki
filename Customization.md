@@ -36,7 +36,18 @@ Eventually, each condition normally either goes away or leads to other condition
 Node name: `OUTCOME`
 
 * `condition`: the kerbal acquires this condition when the outcome is activated (no new condition if empty)
-* removeOldCondition (true of false): whether the original condition should be removed when the outcome is activated (default is true)
+* `removeOldCondition` (true of false): whether the original condition should be removed when the outcome is activated (default is true)
 * `chancePerDay`: chance this outcome is chosen every day
 
 You can use chance modifiers here (see above).
+
+## Celestial Body Configs
+
+You can define custom settings for any celestial body in the game (except asteroids). These affect radiation shielding and radiation emission of a body.
+
+Node name: `PLANET_HEALTH_CONFIG`
+
+* _`name`_: celestial body name (non-localized)
+* `magnetosphere`: exponential coefficient of amount of radiation blocked by magnetosphere (default is 1)
+* `atmosphericAbsorption`: exponential coefficient of amount of radiation blocked by the atmosphere (default is 1)
+* radioactivity: body's natural radiation level at sea level; it slowly decreases with altitude, but it is not affected by the magnetosphere or the atmosphere
