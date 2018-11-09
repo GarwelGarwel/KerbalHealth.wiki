@@ -50,4 +50,4 @@ Node name: `PLANET_HEALTH_CONFIG`
 * _`name`_: celestial body name (non-localized)
 * `magnetosphere`: exponential coefficient of amount of radiation blocked by magnetosphere (default is 1)
 * `atmosphericAbsorption`: exponential coefficient of amount of radiation blocked by the atmosphere (default is 1)
-* radioactivity: body's natural radiation level at sea level; it slowly decreases with altitude, but it is not affected by the magnetosphere or the atmosphere
+* `radioactivity`: body's natural radiation level at sea level; it slowly decreases with altitude, but it is not affected by the magnetosphere or the atmosphere
