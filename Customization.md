@@ -1,5 +1,7 @@
 Kerbal Health is extremely flexible and allows you to change nearly every aspect of the mod. In addition to comprehensive in-game settings, a lot of things can be configured by using ModManager patches (recommended) or simply editing `KerbalHealth.cfg` file in your GameData/KerbalHealth folder. It uses standard KSP ConfigNode format; below is a brief description and syntax. Keys shown in _`italic`_ are mandatory; all the names are case-sensitive.
 
+You can also add, change or remove Kerbal Health functionality in parts [using MM patches|Parts-Configuration].
+
 ## Health Conditions
 
 Node name: `HEALTH_CONDITION`
