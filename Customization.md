@@ -25,13 +25,13 @@ A chance modifier, as you could guess, affects the chance of this condition occu
 
 Node name: `CHANCE_MODIFIER`
 
-* `modification` (possible values: Multiply, Add, Power): type of modification: multiply the base chance, add to it or find power of it (default is Multiply)
+* `modification` (possible values: `Multiply`, `Add`, `Power`): type of modification: multiply the base chance, add to it or find power of it (default is `Multiply`)
 * `value`: constant value by which the base chance is modified (default is 1)
 * `useAttribute` (possible values: courage, stupidity): multiply the `value` by the given attribute (which is always 0..1)
 
 ### Outcomes
 
-Eventually, each condition normally either goes away or leads to other conditions. You define possible outcomes of a condition in OUTCOME nodes. One (or more) of them can be selected randomly on average once a day.
+Eventually, each condition normally either goes away or leads to other conditions. You define possible outcomes of a condition in `OUTCOME `nodes. One (or more) of them can be selected randomly on average once a day.
 
 Node name: `OUTCOME`
 
