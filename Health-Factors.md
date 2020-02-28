@@ -2,7 +2,7 @@ Health factors is what changes a kerbal's health. They can be of two types: ordi
 
 ## Ordinary Health Factors
 
-* **Stress** (kerbal is on a mission): ranges from -0.3 to -2 HP/day, depending on Astronaut Complex level and training (when enabled)
+* **[[Stress|Stress & Training]]** (kerbal is on a mission): ranges from -0.3 to -2 HP/day, depending on Astronaut Complex level and training (when enabled)
 * **Confinement**: -3 HP/day, scaled in proportion to crew per Living Space
 * **Loneliness** (only 1 kerbal on the vessel, badass kerbals immune): -1 HP/day
 * **Microgravity** (orbital/suborbital flight or under 0.1 g conditions, e.g. Minmus): -1 HP/day
