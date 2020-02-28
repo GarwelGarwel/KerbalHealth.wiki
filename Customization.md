@@ -1,6 +1,14 @@
-Kerbal Health is extremely flexible and allows you to change nearly every aspect of the mod. In addition to comprehensive in-game settings, a lot of things can be configured by using ModManager patches (recommended) or simply editing `KerbalHealth.cfg` file in your GameData/KerbalHealth folder. It uses standard KSP ConfigNode format; below is a brief description and syntax. Keys shown in _`italic`_ are mandatory; all the names are case-sensitive.
+Kerbal Health is extremely flexible and allows you to change nearly every aspect of the mod. In addition to comprehensive in-game settings, a lot of things can be configured by using ModManager patches (recommended) or simply editing `KerbalHealth.cfg` file in your GameData/KerbalHealth folder. It uses standard KSP ConfigNode format; below is a brief description and syntax. Keys shown in _`italic`_ are mandatory; all the names are case-sensitive. All configs are kept within the `KERBALHEALTH_CONFIG` node.
 
 You can also add, change or remove Kerbal Health functionality in parts [[using MM patches|Parts-Configuration]].
+
+## Training Caps for Astronaut Facility Levels
+
+Node name: `TRAINING_CAPS`
+
+Keys:
+* `level`: level of the training facility, starts with 1
+* `cap`: maximum training level, in the range between 0 and 1
 
 ## Health Conditions
 
@@ -53,3 +61,25 @@ Node name: `PLANET_HEALTH_CONFIG`
 * `magnetosphere`: exponential coefficient of amount of radiation blocked by magnetosphere (default is 1)
 * `atmosphericAbsorption`: exponential coefficient of amount of radiation blocked by the atmosphere (default is 1)
 * `radioactivity`: body's natural radiation level at sea level; it slowly decreases with altitude, but it is not affected by the magnetosphere or the atmosphere
+
+## Solar Weather Configs
+
+Keys:
+* `solarCycleDuration`: how many in-game years a solar cycle takes
+* `solarCycleStartingPhase`: solar cycle phase on day 1, in a range of 0 to 1 (the solar cycle begins with a minimum level of activity and reaches the maximum level at phase 0.5)
+* `radStormMinChance`: daily chance of a radiation storm during solar minimum
+* `radStormMaxChance`: daily chance of a radiation storm during solar maximum
+
+## Radiation Storm Types
+
+If a radiation storm takes place, its type is chosen from the provided types according to their weights.
+
+Node name: `RADSTORM_TYPE`
+
+Keys:
+* `name`: type name, which is displayed in the alert message
+* `weight`: relative chance of this type of radiation storms
+* `magnitude`: mean magnitude of this type of storms, measured in base daily solar radiation doses (2,500 bananas by default)
+* `magnitudeDispersion`: dispersion of magnitude; the bigger it is, the more actual magnitudes will depart from the mean magnitude, default = 0.4
+* `velocity`: mean radiation storm velocity in m/s, affects the time between the alert and the actual event, default = 500,000 m/s
+* `velocityDispersion`: dispersion of velocity; the bigger it is, the more actual velocities will depart from the mean velocity, default = 0.5
