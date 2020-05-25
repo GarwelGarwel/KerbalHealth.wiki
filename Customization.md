@@ -1,6 +1,90 @@
-Kerbal Health is extremely flexible and allows you to change nearly every aspect of the mod. In addition to comprehensive in-game settings, a lot of things can be configured by using ModManager patches (recommended) or simply editing `KerbalHealth.cfg` file in your GameData/KerbalHealth folder. It uses standard KSP ConfigNode format; below is a brief description and syntax. Keys shown in _`italic`_ are mandatory; all the names are case-sensitive. All configs are kept within the `KERBALHEALTH_CONFIG` node.
+Kerbal Health is extremely flexible and allows you—or other mods' authors—to change nearly every aspect of the mod.
 
-You can also add, change or remove Kerbal Health functionality in parts [[using MM patches|Parts-Configuration]].
+## Settings
+
+Kerbal Health has more than 50 different settings you can adjust as you play. You can enable or disable entire systems (such as [radiation] or [quirks]) or fine-tune their work to match your play style and set of mods. As this mod generally favors challenging gameplay, Moderate or Hard difficulty levels are considered "default".
+
+Third-party mods can adjust default settings with config files. Simply create a config node called `SETTINGS` inside node `KERBALHEALTH_CONFIG` (which is described below in more detail) and add any necessary config values from this list; default values are listed for reference:
+* ModEnabled = true
+* ShowAppLauncherButton = true
+* SortByLocation = true
+* LinesPerPage = 10
+* ShowTraitLevel = true
+* UpdateInterval = 30
+* MinUpdateInterval = 1
+* BaseMaxHP = 100
+* HPPerLevel = 10
+* LowHealthAlert = 0.3
+* DeathEnabled = true
+* ExhaustionStartHealth = 0.2
+* ExhaustionEndHealth = 0.25
+* StressFactor = -2
+* ConfinementBaseFactor = -3
+* LonelinessFactor = -1
+* MicrogravityFactor = -1
+* EVAFactor = -10
+* ConnectedFactor = 0.5
+* HomeFactor = 2
+* KSCFactor = 4
+* TrainingEnabled = true
+* KSCTrainingTime = 40
+* InFlightTrainingTime = 100
+* FamiliarityBonus = 0.5
+* StupidityPenalty = 0
+* ConditionsEnabled = true
+* KSCNotificationsEnabled = false
+* ConditionsChance = 1
+* ConditionsEffect = 1
+* QuirksEnabled = true
+* MaxQuirks = 2
+* QuirkChance = 0.25
+* AwardQuirksOnMissions = false
+* AnomalyQuirkChance = 1
+* StatsAffectQuirkWeights = true
+* RadiationEnabled = true
+* RadiationEffect = 0.1
+* ShieldingEffect = 1
+* InSpaceHighCoefficient = 0.40
+* InSpaceLowCoefficient = 0.20
+* StratoCoefficient = 0.20
+* TroposphereCoefficient = 0.01
+* EVAExposure = 5
+* SolarRadiation = 2500
+* GalacticRadiation = 12500
+* RadStormsEnabled = true
+* RadStormFrequency = 1
+* RadStormMagnitude = 1
+* DecontaminationRate = 100000
+* DecontaminationHealthLoss = 0.75
+* DecontaminationFundsCost = 100000
+* DecontaminationScienceCost = 1000
+* DecontaminationAstronautComplexLevel = 3
+* DecontaminationRNDLevel = 3
+
+Example: A config that doubles all kerbals' HP:
+```
+KERBALHEALTH_CONFIG
+{
+    SETTINGS
+    {
+        BaseMaxHP = 200
+        HPPerLevel = 20
+    }
+}
+```
+
+The settings provided by configs are applied:
+* when starting a new game
+* when running Kerbal Health for the first time
+* when using the Reset Settings option
+
+This feature should be particularly useful for mod authors who want to disable certain Kerbal Health features or adjust them (for instance, to account for bigger solar systems). Note that these settings can still be overriden by the user if he/she changes them manually in-game.
+
+## Mod Configuration
+
+In addition to the in-game settings, many more things can be altered by patching or simply editing `KerbalHealth.cfg` config file in your GameData/KerbalHealth folder.
+
+Keys shown in _`italic`_ are mandatory; all the names are case-sensitive. All configs are kept within the `KERBALHEALTH_CONFIG` node.
 
 ## Training Caps for Astronaut Facility Levels
 
