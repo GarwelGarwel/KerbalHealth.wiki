@@ -2,7 +2,7 @@ Kerbal Health is extremely flexible and allows you—or other mods' authors—to
 
 ## Settings
 
-Kerbal Health has more than 50 different settings you can adjust as you play. You can enable or disable entire systems (such as [radiation] or [quirks]) or fine-tune their work to match your play style and set of mods. As this mod generally favors challenging gameplay, Moderate or Hard difficulty levels are considered "default".
+Kerbal Health has more than 50 different settings you can adjust as you play. You can enable or disable entire systems (such as [[radiation]] or [[quirks]]) or fine-tune their work to match your play style and set of mods. As this mod generally favors challenging gameplay, Moderate or Hard difficulty levels are considered "default".
 
 Third-party mods can adjust default settings with config files. Simply create a config node called `SETTINGS` inside node `KERBALHEALTH_CONFIG` (which is described below in more detail) and add any necessary config values from this list; default values are listed for reference:
 * ModEnabled = true
